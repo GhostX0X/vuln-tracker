@@ -1,0 +1,62 @@
+[
+  {
+    "cve_id": "CVE-2026-138346",
+    "title": "CVE-2026-138346 - Y Soft SAFEQ Cloud PC Client Unauthorized File Access Vulnerability",
+    "link": "https://cvefeed.io/vuln/detail/CVE-2026-138346",
+    "source": "cvefeed.io (High/Critical)",
+    "severity": "high",
+    "score": 8.7,
+    "is_kev": false,
+    "is_watch": true,
+    "pub": "2026-11-29 07:18 UTC",
+    "reported_ago": "1\u00a0hour, 31\u00a0minutes ago"
+  },
+  {
+    "cve_id": "CVE-2026-138201",
+    "title": "CVE-2026-138201 - D-Link DIR-629 NTP Time Service DEVICE.TIME.php os command injection",
+    "link": "https://cvefeed.io/vuln/detail/CVE-2026-138201",
+    "source": "cvefeed.io (High/Critical)",
+    "severity": "critical",
+    "score": 9.9,
+    "is_kev": false,
+    "is_watch": true,
+    "pub": "2026-11-29 07:17 UTC",
+    "reported_ago": "1\u00a0hour, 31\u00a0minutes ago"
+  },
+  {
+    "cve_id": "CVE-2026-138199",
+    "title": "CVE-2026-138199 - D-Link DIR-629 DHCP Server dhcpserver.php dhcps4start os command injection",
+    "link": "https://cvefeed.io/vuln/detail/CVE-2026-138199",
+    "source": "cvefeed.io (High/Critical)",
+    "severity": "critical",
+    "score": 9.9,
+    "is_kev": false,
+    "is_watch": true,
+    "pub": "2026-11-29 06:17 UTC",
+    "reported_ago": "2\u00a0hours, 31\u00a0minutes ago"
+  },
+  {
+    "cve_id": "CVE-2026-138165",
+    "title": "CVE-2026-138165 - D-Link R15 Upload nodered os command injection",
+    "link": "https://cvefeed.io/vuln/detail/CVE-2026-138165",
+    "source": "cvefeed.io (High/Critical)",
+    "severity": "critical",
+    "score": 10.0,
+    "is_kev": false,
+    "is_watch": true,
+    "pub": "2026-11-29 05:18 UTC",
+    "reported_ago": "3\u00a0hours, 31\u00a0minutes ago"
+  },
+  {
+    "cve_id": "CVE-2026-138102",
+    "title": "CVE-2026-138102 - D-Link DIR-620S Diagnostic anweb os command injection",
+    "link": "https://cvefeed.io/vuln/detail/CVE-2026-138102",
+    "source": "cvefeed.io (High/Critical)",
+    "severity": "critical",
+    "score": 9.9,
+    "is_kev": false,
+    "is_watch": true,
+    "pub": "2026-11-29 02:18 UTC",
+    "reported_ago": "6\u00a0hours, 31\u00a0minutes ago"
+  }
+]

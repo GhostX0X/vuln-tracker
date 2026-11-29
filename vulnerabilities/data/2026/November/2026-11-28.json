@@ -142,5 +142,41 @@
     "is_watch": true,
     "pub": "2026-11-28 14:17 UTC",
     "reported_ago": "5\u00a0hours, 43\u00a0minutes ago"
+  },
+  {
+    "cve_id": "CVE-2026-138091",
+    "title": "CVE-2026-138091 - Tenda AC10U Web UI telnet TendaTelnet missing authentication",
+    "link": "https://cvefeed.io/vuln/detail/CVE-2026-138091",
+    "source": "cvefeed.io (High/Critical)",
+    "severity": "critical",
+    "score": 10.0,
+    "is_kev": false,
+    "is_watch": false,
+    "pub": "2026-11-28 23:16 UTC",
+    "reported_ago": "2\u00a0hours, 35\u00a0minutes ago"
+  },
+  {
+    "cve_id": "CVE-2026-138090",
+    "title": "CVE-2026-138090 - Tenda AC10U ATE Service httpd ate_ifconfig_set os command injection",
+    "link": "https://cvefeed.io/vuln/detail/CVE-2026-138090",
+    "source": "cvefeed.io (High/Critical)",
+    "severity": "critical",
+    "score": 10.0,
+    "is_kev": false,
+    "is_watch": true,
+    "pub": "2026-11-28 23:16 UTC",
+    "reported_ago": "2\u00a0hours, 35\u00a0minutes ago"
+  },
+  {
+    "cve_id": "CVE-2026-138082",
+    "title": "CVE-2026-138082 - Tenda AC10U ATE Service httpd ate_ifconfig_set os command injection",
+    "link": "https://cvefeed.io/vuln/detail/CVE-2026-138082",
+    "source": "cvefeed.io (High/Critical)",
+    "severity": "critical",
+    "score": 10.0,
+    "is_kev": false,
+    "is_watch": true,
+    "pub": "2026-11-28 21:17 UTC",
+    "reported_ago": "4\u00a0hours, 34\u00a0minutes ago"
   }
 ]

@@ -238,5 +238,65 @@
     "is_watch": false,
     "pub": "2026-11-29 13:17 UTC",
     "reported_ago": "5\u00a0hours, 13\u00a0minutes ago"
+  },
+  {
+    "cve_id": "CVE-2026-138444",
+    "title": "CVE-2026-138444 - CHGNet through 0.4.2 Insecure Deserialization RCE via CHGNet.from_file torch.load",
+    "link": "https://cvefeed.io/vuln/detail/CVE-2026-138444",
+    "source": "cvefeed.io (High/Critical)",
+    "severity": "high",
+    "score": 8.4,
+    "is_kev": false,
+    "is_watch": true,
+    "pub": "2026-11-29 22:54 UTC",
+    "reported_ago": "34\u00a0minutes ago"
+  },
+  {
+    "cve_id": "CVE-2026-138445",
+    "title": "CVE-2026-138445 - Umami through 3.5.0 SQL Injection via Reports API Filter Prefix",
+    "link": "https://cvefeed.io/vuln/detail/CVE-2026-138445",
+    "source": "cvefeed.io (High/Critical)",
+    "severity": "critical",
+    "score": 9.9,
+    "is_kev": false,
+    "is_watch": true,
+    "pub": "2026-11-29 22:54 UTC",
+    "reported_ago": "34\u00a0minutes ago"
+  },
+  {
+    "cve_id": "CVE-2026-138311",
+    "title": "CVE-2026-138311 - RT-Thread 9PFS Filesystem Driver dfs_9pfs.c get_rx_value64_of type conversion",
+    "link": "https://cvefeed.io/vuln/detail/CVE-2026-138311",
+    "source": "cvefeed.io (High/Critical)",
+    "severity": "high",
+    "score": 8.7,
+    "is_kev": false,
+    "is_watch": false,
+    "pub": "2026-11-29 21:17 UTC",
+    "reported_ago": "2\u00a0hours, 12\u00a0minutes ago"
+  },
+  {
+    "cve_id": "CVE-2026-130477",
+    "title": "CVE-2026-130477 - Kernel user mode: dynamic thread and stack objects can be freed while their thread is still running or exiting (use-after-free)",
+    "link": "https://cvefeed.io/vuln/detail/CVE-2026-130477",
+    "source": "cvefeed.io (High/Critical)",
+    "severity": "high",
+    "score": 8.8,
+    "is_kev": false,
+    "is_watch": true,
+    "pub": "2026-11-29 21:17 UTC",
+    "reported_ago": "2\u00a0hours, 12\u00a0minutes ago"
+  },
+  {
+    "cve_id": "CVE-2026-104378",
+    "title": "CVE-2026-104378 - Out-of-bounds write in DesignWare I3C driver direct CCC handling via unbounded target count",
+    "link": "https://cvefeed.io/vuln/detail/CVE-2026-104378",
+    "source": "cvefeed.io (High/Critical)",
+    "severity": "high",
+    "score": 8.8,
+    "is_kev": false,
+    "is_watch": true,
+    "pub": "2026-11-29 21:17 UTC",
+    "reported_ago": "2\u00a0hours, 12\u00a0minutes ago"
   }
 ]

@@ -1,6 +1,6 @@
 # 🚨 Vulnerability Feed Status
 
-Last checked: 2026-12-05T04:36:59.734393+00:00 UTC
+Last checked: 2026-12-05T13:46:43.993630+00:00 UTC
 
 ## 📡 Configured sources
 
@@ -12,6 +12,7 @@ Last checked: 2026-12-05T04:36:59.734393+00:00 UTC
 ## 📅 Counts by date (latest first)
 
 ```
+2026-12-05 |   2 █
 2026-12-04 |  82 ███████████████
 2026-12-03 |  25 ████
 2026-12-02 |  20 ████
@@ -25,11 +26,11 @@ Last checked: 2026-12-05T04:36:59.734393+00:00 UTC
 2026-11-24 |  73 █████████████
 2026-11-23 |  37 ███████
 2026-11-22 |  28 █████
-2026-11-21 |  38 ███████
 ```
 
 | Date | Count |
 |------|------:|
+| [2026-12-05](vulnerabilities/2026/December/2026-12-05.md) | 2 |
 | [2026-12-04](vulnerabilities/2026/December/2026-12-04.md) | 82 |
 | [2026-12-03](vulnerabilities/2026/December/2026-12-03.md) | 25 |
 | [2026-12-02](vulnerabilities/2026/December/2026-12-02.md) | 20 |
@@ -43,6 +44,5 @@ Last checked: 2026-12-05T04:36:59.734393+00:00 UTC
 | [2026-11-24](vulnerabilities/2026/November/2026-11-24.md) | 73 |
 | [2026-11-23](vulnerabilities/2026/November/2026-11-23.md) | 37 |
 | [2026-11-22](vulnerabilities/2026/November/2026-11-22.md) | 28 |
-| [2026-11-21](vulnerabilities/2026/November/2026-11-21.md) | 38 |
 
 Browse `vulnerabilities/<year>/<month>/` for the full archive — each folder has an index sorted latest-first.

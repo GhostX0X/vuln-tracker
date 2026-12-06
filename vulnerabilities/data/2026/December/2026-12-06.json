@@ -298,5 +298,53 @@
     "is_watch": true,
     "pub": "2026-12-06 00:16 UTC",
     "reported_ago": "1\u00a0hour, 2\u00a0minutes ago"
+  },
+  {
+    "cve_id": "CVE-2026-145755",
+    "title": "CVE-2026-145755 - OpenSAML C++ SAML Assertion Authentication Bypass",
+    "link": "https://cvefeed.io/vuln/detail/CVE-2026-145755",
+    "source": "cvefeed.io (High/Critical)",
+    "severity": "critical",
+    "score": 9.1,
+    "is_kev": false,
+    "is_watch": true,
+    "pub": "2026-12-06 09:18 UTC",
+    "reported_ago": "1\u00a0hour, 28\u00a0minutes ago"
+  },
+  {
+    "cve_id": "CVE-2026-136104",
+    "title": "CVE-2026-136104 - WordPress All-in-One WP Migration plugin < 7.114 - PHP Object Injection vulnerability",
+    "link": "https://cvefeed.io/vuln/detail/CVE-2026-136104",
+    "source": "cvefeed.io (High/Critical)",
+    "severity": "high",
+    "score": 8.8,
+    "is_kev": false,
+    "is_watch": true,
+    "pub": "2026-12-06 09:18 UTC",
+    "reported_ago": "1\u00a0hour, 28\u00a0minutes ago"
+  },
+  {
+    "cve_id": "CVE-2026-145676",
+    "title": "CVE-2026-145676 - LiteLLM before 1.83.0 Authentication Bypass via Password Hash Exposure and Pass-the-Hash",
+    "link": "https://cvefeed.io/vuln/detail/CVE-2026-145676",
+    "source": "cvefeed.io (High/Critical)",
+    "severity": "high",
+    "score": 8.6,
+    "is_kev": false,
+    "is_watch": true,
+    "pub": "2026-12-06 01:18 UTC",
+    "reported_ago": "9\u00a0hours, 29\u00a0minutes ago"
+  },
+  {
+    "cve_id": "CVE-2026-145673",
+    "title": "CVE-2026-145673 - BerriAI LiteLLM before 1.88.6 File Read and RCE via /utils/transform_request",
+    "link": "https://cvefeed.io/vuln/detail/CVE-2026-145673",
+    "source": "cvefeed.io (High/Critical)",
+    "severity": "high",
+    "score": 8.6,
+    "is_kev": false,
+    "is_watch": true,
+    "pub": "2026-12-06 01:18 UTC",
+    "reported_ago": "9\u00a0hours, 29\u00a0minutes ago"
   }
 ]

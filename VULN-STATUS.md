@@ -1,6 +1,6 @@
 # 🚨 Vulnerability Feed Status
 
-Last checked: 2026-12-06T11:23:22.423541+00:00 UTC
+Last checked: 2026-12-06T19:27:09.005869+00:00 UTC
 
 ## 📡 Configured sources
 
@@ -12,7 +12,7 @@ Last checked: 2026-12-06T11:23:22.423541+00:00 UTC
 ## 📅 Counts by date (latest first)
 
 ```
-2026-12-06 |  29 █████
+2026-12-06 |  39 ███████
 2026-12-05 |  27 █████
 2026-12-04 |  82 ███████████████
 2026-12-03 |  25 ████
@@ -30,7 +30,7 @@ Last checked: 2026-12-06T11:23:22.423541+00:00 UTC
 
 | Date | Count |
 |------|------:|
-| [2026-12-06](vulnerabilities/2026/December/2026-12-06.md) | 29 |
+| [2026-12-06](vulnerabilities/2026/December/2026-12-06.md) | 39 |
 | [2026-12-05](vulnerabilities/2026/December/2026-12-05.md) | 27 |
 | [2026-12-04](vulnerabilities/2026/December/2026-12-04.md) | 82 |
 | [2026-12-03](vulnerabilities/2026/December/2026-12-03.md) | 25 |

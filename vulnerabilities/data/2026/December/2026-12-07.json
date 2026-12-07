@@ -1,0 +1,38 @@
+[
+  {
+    "cve_id": "CVE-2026-145768",
+    "title": "CVE-2026-145768 - Edimax BR-6288ACL formAutoFWupgrade os command injection",
+    "link": "https://cvefeed.io/vuln/detail/CVE-2026-145768",
+    "source": "cvefeed.io (High/Critical)",
+    "severity": "critical",
+    "score": 10.0,
+    "is_kev": false,
+    "is_watch": true,
+    "pub": "2026-12-07 00:18 UTC",
+    "reported_ago": "32\u00a0minutes ago"
+  },
+  {
+    "cve_id": "CVE-2026-145767",
+    "title": "CVE-2026-145767 - Edimax BR-6288ACL formAccept command injection",
+    "link": "https://cvefeed.io/vuln/detail/CVE-2026-145767",
+    "source": "cvefeed.io (High/Critical)",
+    "severity": "critical",
+    "score": 10.0,
+    "is_kev": false,
+    "is_watch": true,
+    "pub": "2026-12-07 00:18 UTC",
+    "reported_ago": "32\u00a0minutes ago"
+  },
+  {
+    "cve_id": "CVE-2026-144700",
+    "title": "CVE-2026-144700 - Octopus Server Active Directory Authentication Improper Input Validation",
+    "link": "https://cvefeed.io/vuln/detail/CVE-2026-144700",
+    "source": "cvefeed.io (High/Critical)",
+    "severity": "high",
+    "score": 8.3,
+    "is_kev": false,
+    "is_watch": false,
+    "pub": "2026-12-07 00:18 UTC",
+    "reported_ago": "32\u00a0minutes ago"
+  }
+]

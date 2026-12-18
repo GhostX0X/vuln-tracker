@@ -1,0 +1,110 @@
+[
+  {
+    "cve_id": "CVE-2026-144495",
+    "title": "CVE-2026-144495 - DPS Telecom NetGuardian 832A G5 contains a stack b",
+    "link": "https://cvefeed.io/vuln/detail/CVE-2026-144495",
+    "source": "cvefeed.io (High/Critical)",
+    "severity": "high",
+    "score": 8.2,
+    "is_kev": false,
+    "is_watch": false,
+    "pub": "2026-12-18 00:38 UTC",
+    "reported_ago": "40\u00a0minutes ago"
+  },
+  {
+    "cve_id": "CVE-2026-140438",
+    "title": "CVE-2026-140438 - DPS Telecom NetGuardian 832A G5 does not authentic",
+    "link": "https://cvefeed.io/vuln/detail/CVE-2026-140438",
+    "source": "cvefeed.io (High/Critical)",
+    "severity": "high",
+    "score": 8.2,
+    "is_kev": false,
+    "is_watch": false,
+    "pub": "2026-12-18 00:30 UTC",
+    "reported_ago": "47\u00a0minutes ago"
+  },
+  {
+    "cve_id": "CVE-2026-140328",
+    "title": "CVE-2026-140328 - DPS Telecom NetGuardian 832A G5 contains an out-of",
+    "link": "https://cvefeed.io/vuln/detail/CVE-2026-140328",
+    "source": "cvefeed.io (High/Critical)",
+    "severity": "high",
+    "score": 8.2,
+    "is_kev": false,
+    "is_watch": false,
+    "pub": "2026-12-18 00:28 UTC",
+    "reported_ago": "49\u00a0minutes ago"
+  },
+  {
+    "cve_id": "CVE-2026-134911",
+    "title": "CVE-2026-134911 - DPS Telecom NetGuardian832-G5 Authentication Bypass by Spoofing",
+    "link": "https://cvefeed.io/vuln/detail/CVE-2026-134911",
+    "source": "cvefeed.io (High/Critical)",
+    "severity": "critical",
+    "score": 9.8,
+    "is_kev": false,
+    "is_watch": true,
+    "pub": "2026-12-18 00:26 UTC",
+    "reported_ago": "51\u00a0minutes ago"
+  },
+  {
+    "cve_id": "CVE-2026-134906",
+    "title": "CVE-2026-134906 - DPS Telecom NetGuardian832-G5 Plaintext Storage of a Password",
+    "link": "https://cvefeed.io/vuln/detail/CVE-2026-134906",
+    "source": "cvefeed.io (High/Critical)",
+    "severity": "high",
+    "score": 8.7,
+    "is_kev": false,
+    "is_watch": false,
+    "pub": "2026-12-18 00:24 UTC",
+    "reported_ago": "53\u00a0minutes ago"
+  },
+  {
+    "cve_id": "CVE-2026-155182",
+    "title": "CVE-2026-155182 - DrayTek Vigor2960 cvmupload mainfunction.cgi os command injection",
+    "link": "https://cvefeed.io/vuln/detail/CVE-2026-155182",
+    "source": "cvefeed.io (High/Critical)",
+    "severity": "critical",
+    "score": 9.9,
+    "is_kev": false,
+    "is_watch": true,
+    "pub": "2026-12-18 00:15 UTC",
+    "reported_ago": "1\u00a0hour, 2\u00a0minutes ago"
+  },
+  {
+    "cve_id": "CVE-2026-142704",
+    "title": "CVE-2026-142704 - collect_client(org_id) leaks another org's ACL policy into the caller's org, allowing cross-tenant privilege escalation (endpoint command execution)",
+    "link": "https://cvefeed.io/vuln/detail/CVE-2026-142704",
+    "source": "cvefeed.io (High/Critical)",
+    "severity": "high",
+    "score": 8.7,
+    "is_kev": false,
+    "is_watch": true,
+    "pub": "2026-12-18 00:13 UTC",
+    "reported_ago": "1\u00a0hour, 5\u00a0minutes ago"
+  },
+  {
+    "cve_id": "CVE-2026-97392",
+    "title": "CVE-2026-97392 - Prism Coder has Unauthenticated Public MCP Tool Exposure via HTTP Bridge",
+    "link": "https://cvefeed.io/vuln/detail/CVE-2026-97392",
+    "source": "cvefeed.io (High/Critical)",
+    "severity": "critical",
+    "score": 9.4,
+    "is_kev": false,
+    "is_watch": false,
+    "pub": "2026-12-18 00:08 UTC",
+    "reported_ago": "1\u00a0hour, 9\u00a0minutes ago"
+  },
+  {
+    "cve_id": "CVE-2026-155181",
+    "title": "CVE-2026-155181 - DrayTek Vigor2960 apmupload mainfunction.cgi doAPMUpload command injection",
+    "link": "https://cvefeed.io/vuln/detail/CVE-2026-155181",
+    "source": "cvefeed.io (High/Critical)",
+    "severity": "critical",
+    "score": 9.9,
+    "is_kev": false,
+    "is_watch": true,
+    "pub": "2026-12-18 00:00 UTC",
+    "reported_ago": "1\u00a0hour, 17\u00a0minutes ago"
+  }
+]

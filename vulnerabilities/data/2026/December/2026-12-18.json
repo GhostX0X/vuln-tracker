@@ -1510,5 +1510,101 @@
     "is_watch": false,
     "pub": "2026-12-18 21:18 UTC",
     "reported_ago": "2\u00a0hours, 45\u00a0minutes ago"
+  },
+  {
+    "cve_id": "CVE-2026-155382",
+    "title": "CVE-2026-155382 - Tapflow: Unauthenticated path traversal in the relay's static file handler exposes the JWT secret and database",
+    "link": "https://cvefeed.io/vuln/detail/CVE-2026-155382",
+    "source": "cvefeed.io (High/Critical)",
+    "severity": "critical",
+    "score": 9.8,
+    "is_kev": false,
+    "is_watch": true,
+    "pub": "2026-12-18 23:59 UTC",
+    "reported_ago": "7\u00a0hours, 40\u00a0minutes ago"
+  },
+  {
+    "cve_id": "CVE-2026-18088",
+    "title": "CVE-2026-18088 - IBM Financial Transaction Manager (FTM) Cross-Site Scripting",
+    "link": "https://cvefeed.io/vuln/detail/CVE-2026-18088",
+    "source": "cvefeed.io (High/Critical)",
+    "severity": "critical",
+    "score": 9.3,
+    "is_kev": false,
+    "is_watch": true,
+    "pub": "2026-12-18 23:49 UTC",
+    "reported_ago": "7\u00a0hours, 50\u00a0minutes ago"
+  },
+  {
+    "cve_id": "CVE-2026-153061",
+    "title": "CVE-2026-153061 - cluster-api-provider-azure: AzureClusterIdentity userAssignedIdentityCredentialsPath allows authenticating as another managed identity",
+    "link": "https://cvefeed.io/vuln/detail/CVE-2026-153061",
+    "source": "cvefeed.io (High/Critical)",
+    "severity": "high",
+    "score": 8.5,
+    "is_kev": false,
+    "is_watch": true,
+    "pub": "2026-12-18 23:43 UTC",
+    "reported_ago": "7\u00a0hours, 56\u00a0minutes ago"
+  },
+  {
+    "cve_id": "CVE-2026-153060",
+    "title": "CVE-2026-153060 - cluster-api-provider-azure: AzureClusterIdentity spec.clientSecret allows reading and using Azure credentials from another namespace",
+    "link": "https://cvefeed.io/vuln/detail/CVE-2026-153060",
+    "source": "cvefeed.io (High/Critical)",
+    "severity": "critical",
+    "score": 9.9,
+    "is_kev": false,
+    "is_watch": true,
+    "pub": "2026-12-18 23:42 UTC",
+    "reported_ago": "7\u00a0hours, 57\u00a0minutes ago"
+  },
+  {
+    "cve_id": "CVE-2026-153059",
+    "title": "CVE-2026-153059 - cluster-api-provider-azure: AzureClusterIdentity spec.certPath allows reading arbitrary files from the CAPZ controller pod",
+    "link": "https://cvefeed.io/vuln/detail/CVE-2026-153059",
+    "source": "cvefeed.io (High/Critical)",
+    "severity": "critical",
+    "score": 9.6,
+    "is_kev": false,
+    "is_watch": true,
+    "pub": "2026-12-18 23:42 UTC",
+    "reported_ago": "7\u00a0hours, 57\u00a0minutes ago"
+  },
+  {
+    "cve_id": "CVE-2026-150035",
+    "title": "CVE-2026-150035 - cluster-api-provider-azure: AzureClusterIdentity allowedNamespaces not enforced outside AzureCluster and AzureManagedControlPlane controllers",
+    "link": "https://cvefeed.io/vuln/detail/CVE-2026-150035",
+    "source": "cvefeed.io (High/Critical)",
+    "severity": "critical",
+    "score": 9.9,
+    "is_kev": false,
+    "is_watch": true,
+    "pub": "2026-12-18 23:42 UTC",
+    "reported_ago": "7\u00a0hours, 58\u00a0minutes ago"
+  },
+  {
+    "cve_id": "CVE-2026-152127",
+    "title": "CVE-2026-152127 - Wallos: \"Disable password login\" (SSO-only) is not enforced server-side \u2014 password authentication remains fully usable",
+    "link": "https://cvefeed.io/vuln/detail/CVE-2026-152127",
+    "source": "cvefeed.io (High/Critical)",
+    "severity": "high",
+    "score": 8.8,
+    "is_kev": false,
+    "is_watch": true,
+    "pub": "2026-12-18 23:33 UTC",
+    "reported_ago": "8\u00a0hours, 6\u00a0minutes ago"
+  },
+  {
+    "cve_id": "CVE-2026-152128",
+    "title": "CVE-2026-152128 - Per-queue authorization bypass allows restricted staff to read and modify foreign tickets and private follow-ups",
+    "link": "https://cvefeed.io/vuln/detail/CVE-2026-152128",
+    "source": "cvefeed.io (High/Critical)",
+    "severity": "high",
+    "score": 8.1,
+    "is_kev": false,
+    "is_watch": false,
+    "pub": "2026-12-18 23:08 UTC",
+    "reported_ago": "8\u00a0hours, 31\u00a0minutes ago"
   }
 ]

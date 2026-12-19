@@ -1,0 +1,38 @@
+[
+  {
+    "cve_id": "CVE-2026-155756",
+    "title": "CVE-2026-155756 - R1Soft Server Backup Authentication Bypass Vulnerability",
+    "link": "https://cvefeed.io/vuln/detail/CVE-2026-155756",
+    "source": "cvefeed.io (High/Critical)",
+    "severity": "critical",
+    "score": 9.8,
+    "is_kev": false,
+    "is_watch": true,
+    "pub": "2026-12-19 01:44 UTC",
+    "reported_ago": "5\u00a0hours, 55\u00a0minutes ago"
+  },
+  {
+    "cve_id": "CVE-2026-155513",
+    "title": "CVE-2026-155513 - Acronis Backup Plugin for cPanel & WHM Local Privilege Escalation",
+    "link": "https://cvefeed.io/vuln/detail/CVE-2026-155513",
+    "source": "cvefeed.io (High/Critical)",
+    "severity": "high",
+    "score": 8.8,
+    "is_kev": false,
+    "is_watch": true,
+    "pub": "2026-12-19 01:11 UTC",
+    "reported_ago": "6\u00a0hours, 28\u00a0minutes ago"
+  },
+  {
+    "cve_id": "CVE-2026-102575",
+    "title": "CVE-2026-102575 - IBM Sterling B2B Integrator and IBM Sterling File Gateway are vulnerable to SQL injection",
+    "link": "https://cvefeed.io/vuln/detail/CVE-2026-102575",
+    "source": "cvefeed.io (High/Critical)",
+    "severity": "high",
+    "score": 8.7,
+    "is_kev": false,
+    "is_watch": true,
+    "pub": "2026-12-19 00:03 UTC",
+    "reported_ago": "7\u00a0hours, 36\u00a0minutes ago"
+  }
+]

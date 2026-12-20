@@ -538,5 +538,29 @@
     "is_watch": true,
     "pub": "2026-12-19 16:38 UTC",
     "reported_ago": "3\u00a0hours, 12\u00a0minutes ago"
+  },
+  {
+    "cve_id": "CVE-2026-150192",
+    "title": "CVE-2026-150192 - wolfSSL_clear() issue with ephemeral-key flag reset",
+    "link": "https://cvefeed.io/vuln/detail/CVE-2026-150192",
+    "source": "cvefeed.io (High/Critical)",
+    "severity": "high",
+    "score": 8.3,
+    "is_kev": false,
+    "is_watch": false,
+    "pub": "2026-12-19 21:46 UTC",
+    "reported_ago": "4\u00a0hours, 6\u00a0minutes ago"
+  },
+  {
+    "cve_id": "CVE-2026-150191",
+    "title": "CVE-2026-150191 - wolfSSL_X509_verify_cert() stale temporary CA",
+    "link": "https://cvefeed.io/vuln/detail/CVE-2026-150191",
+    "source": "cvefeed.io (High/Critical)",
+    "severity": "high",
+    "score": 8.3,
+    "is_kev": false,
+    "is_watch": false,
+    "pub": "2026-12-19 21:42 UTC",
+    "reported_ago": "4\u00a0hours, 10\u00a0minutes ago"
   }
 ]

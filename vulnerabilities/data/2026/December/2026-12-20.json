@@ -754,5 +754,89 @@
     "is_watch": true,
     "pub": "2026-12-20 21:17 UTC",
     "reported_ago": "1\u00a0hour, 4\u00a0minutes ago"
+  },
+  {
+    "cve_id": "CVE-2026-149145",
+    "title": "CVE-2026-149145 - Child-org administrator can impersonate an org admin and take over the root org",
+    "link": "https://cvefeed.io/vuln/detail/CVE-2026-149145",
+    "source": "cvefeed.io (High/Critical)",
+    "severity": "high",
+    "score": 8.7,
+    "is_kev": false,
+    "is_watch": false,
+    "pub": "2026-12-20 23:30 UTC",
+    "reported_ago": "1\u00a0hour, 15\u00a0minutes ago"
+  },
+  {
+    "cve_id": "CVE-2026-156245",
+    "title": "CVE-2026-156245 - TRENDnet TEW-921DAP Action Dispatcher ssi missing authentication",
+    "link": "https://cvefeed.io/vuln/detail/CVE-2026-156245",
+    "source": "cvefeed.io (High/Critical)",
+    "severity": "critical",
+    "score": 10.0,
+    "is_kev": false,
+    "is_watch": false,
+    "pub": "2026-12-20 23:30 UTC",
+    "reported_ago": "1\u00a0hour, 15\u00a0minutes ago"
+  },
+  {
+    "cve_id": "CVE-2026-144471",
+    "title": "CVE-2026-144471 - dcm4che through 5.35.2 Arbitrary File Write via StoreSCP SOP Instance UID Path Traversal",
+    "link": "https://cvefeed.io/vuln/detail/CVE-2026-144471",
+    "source": "cvefeed.io (High/Critical)",
+    "severity": "critical",
+    "score": 9.1,
+    "is_kev": false,
+    "is_watch": true,
+    "pub": "2026-12-20 23:29 UTC",
+    "reported_ago": "1\u00a0hour, 16\u00a0minutes ago"
+  },
+  {
+    "cve_id": "CVE-2026-156414",
+    "title": "CVE-2026-156414 - FFmpeg 5.0 through 9.1 Heap Out-of-Bounds Access via morpho Filter Oversized Structure Input",
+    "link": "https://cvefeed.io/vuln/detail/CVE-2026-156414",
+    "source": "cvefeed.io (High/Critical)",
+    "severity": "high",
+    "score": 8.5,
+    "is_kev": false,
+    "is_watch": false,
+    "pub": "2026-12-20 23:19 UTC",
+    "reported_ago": "1\u00a0hour, 26\u00a0minutes ago"
+  },
+  {
+    "cve_id": "CVE-2026-156244",
+    "title": "CVE-2026-156244 - TRENDnet TEW-921DAP ssi missing authentication",
+    "link": "https://cvefeed.io/vuln/detail/CVE-2026-156244",
+    "source": "cvefeed.io (High/Critical)",
+    "severity": "high",
+    "score": 8.7,
+    "is_kev": false,
+    "is_watch": false,
+    "pub": "2026-12-20 23:15 UTC",
+    "reported_ago": "1\u00a0hour, 30\u00a0minutes ago"
+  },
+  {
+    "cve_id": "CVE-2026-156241",
+    "title": "CVE-2026-156241 - Linksys Velop LN1100 JNAP Action run_central.sh BTRequestGetSmartConnectStatus os command injection",
+    "link": "https://cvefeed.io/vuln/detail/CVE-2026-156241",
+    "source": "cvefeed.io (High/Critical)",
+    "severity": "critical",
+    "score": 9.4,
+    "is_kev": false,
+    "is_watch": true,
+    "pub": "2026-12-20 22:30 UTC",
+    "reported_ago": "2\u00a0hours, 15\u00a0minutes ago"
+  },
+  {
+    "cve_id": "CVE-2026-156240",
+    "title": "CVE-2026-156240 - Linksys Velop LN1100 JNAP Action run_central.sh BTRequestStartSmartConnectClient os command injection",
+    "link": "https://cvefeed.io/vuln/detail/CVE-2026-156240",
+    "source": "cvefeed.io (High/Critical)",
+    "severity": "critical",
+    "score": 9.4,
+    "is_kev": false,
+    "is_watch": true,
+    "pub": "2026-12-20 22:15 UTC",
+    "reported_ago": "2\u00a0hours, 30\u00a0minutes ago"
   }
 ]

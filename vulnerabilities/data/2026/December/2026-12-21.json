@@ -826,5 +826,29 @@
     "is_watch": true,
     "pub": "2026-12-21 19:19 UTC",
     "reported_ago": "3\u00a0hours, 24\u00a0minutes ago"
+  },
+  {
+    "cve_id": "CVE-2026-97391",
+    "title": "CVE-2026-97391 - pheditor: Terminal command-allowlist bypass via argument injection leads to RCE \u2014 surviving vector after the metacharacter-sanitization fixes",
+    "link": "https://cvefeed.io/vuln/detail/CVE-2026-97391",
+    "source": "cvefeed.io (High/Critical)",
+    "severity": "high",
+    "score": 8.8,
+    "is_kev": false,
+    "is_watch": true,
+    "pub": "2026-12-21 23:19 UTC",
+    "reported_ago": "4\u00a0hours, 46\u00a0minutes ago"
+  },
+  {
+    "cve_id": "CVE-2026-77437",
+    "title": "CVE-2026-77437 - Kiwi TCMS: ORM filter injection in User.filter RPC method allows password hash extraction",
+    "link": "https://cvefeed.io/vuln/detail/CVE-2026-77437",
+    "source": "cvefeed.io (High/Critical)",
+    "severity": "high",
+    "score": 8.5,
+    "is_kev": false,
+    "is_watch": true,
+    "pub": "2026-12-21 23:19 UTC",
+    "reported_ago": "4\u00a0hours, 46\u00a0minutes ago"
   }
 ]

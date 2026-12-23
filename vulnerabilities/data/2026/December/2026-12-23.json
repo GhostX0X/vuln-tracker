@@ -1,0 +1,98 @@
+[
+  {
+    "cve_id": "CVE-2026-158483",
+    "title": "CVE-2026-158483 - llama.cpp through b13638 Heap Out-of-Bounds Read/Write via ggml-rpc Tensor Stride",
+    "link": "https://cvefeed.io/vuln/detail/CVE-2026-158483",
+    "source": "cvefeed.io (High/Critical)",
+    "severity": "high",
+    "score": 8.8,
+    "is_kev": false,
+    "is_watch": false,
+    "pub": "2026-12-23 02:37 UTC",
+    "reported_ago": "20\u00a0minutes ago"
+  },
+  {
+    "cve_id": "CVE-2026-118520",
+    "title": "CVE-2026-118520 - Bookster <= 3.3.0 - Authenticated (Subscriber+) Remote Code Execution via 'sanitize_callback' JSON Parameter",
+    "link": "https://cvefeed.io/vuln/detail/CVE-2026-118520",
+    "source": "cvefeed.io (High/Critical)",
+    "severity": "high",
+    "score": 8.8,
+    "is_kev": false,
+    "is_watch": true,
+    "pub": "2026-12-23 02:25 UTC",
+    "reported_ago": "33\u00a0minutes ago"
+  },
+  {
+    "cve_id": "CVE-2026-153412",
+    "title": "CVE-2026-153412 - ASUS ProArt PA32UCX Hard-Coded Cryptographic Key Vulnerability",
+    "link": "https://cvefeed.io/vuln/detail/CVE-2026-153412",
+    "source": "cvefeed.io (High/Critical)",
+    "severity": "high",
+    "score": 8.7,
+    "is_kev": false,
+    "is_watch": false,
+    "pub": "2026-12-23 02:19 UTC",
+    "reported_ago": "39\u00a0minutes ago"
+  },
+  {
+    "cve_id": "CVE-2026-158339",
+    "title": "CVE-2026-158339 - F Prime 4.3.0 through 4.4.2 Path Traversal via CFDP Metadata PDU Filename",
+    "link": "https://cvefeed.io/vuln/detail/CVE-2026-158339",
+    "source": "cvefeed.io (High/Critical)",
+    "severity": "critical",
+    "score": 9.1,
+    "is_kev": false,
+    "is_watch": true,
+    "pub": "2026-12-23 00:19 UTC",
+    "reported_ago": "2\u00a0hours, 39\u00a0minutes ago"
+  },
+  {
+    "cve_id": "CVE-2026-158338",
+    "title": "CVE-2026-158338 - zip-a-folder 2.0.0 before 7.0.1 Path Traversal via collectGlobEntries Glob Pattern",
+    "link": "https://cvefeed.io/vuln/detail/CVE-2026-158338",
+    "source": "cvefeed.io (High/Critical)",
+    "severity": "high",
+    "score": 8.7,
+    "is_kev": false,
+    "is_watch": true,
+    "pub": "2026-12-23 00:19 UTC",
+    "reported_ago": "2\u00a0hours, 39\u00a0minutes ago"
+  },
+  {
+    "cve_id": "CVE-2026-158336",
+    "title": "CVE-2026-158336 - Twenty before 2.74.0 Invitation Takeover via Unverified Email Registration",
+    "link": "https://cvefeed.io/vuln/detail/CVE-2026-158336",
+    "source": "cvefeed.io (High/Critical)",
+    "severity": "critical",
+    "score": 9.1,
+    "is_kev": false,
+    "is_watch": false,
+    "pub": "2026-12-23 00:19 UTC",
+    "reported_ago": "2\u00a0hours, 39\u00a0minutes ago"
+  },
+  {
+    "cve_id": "CVE-2026-158335",
+    "title": "CVE-2026-158335 - Gravitee API Management before 4.10.35, 4.11.32, 4.12.26, and 4.13.2 RCE via SpEL Injection",
+    "link": "https://cvefeed.io/vuln/detail/CVE-2026-158335",
+    "source": "cvefeed.io (High/Critical)",
+    "severity": "high",
+    "score": 8.8,
+    "is_kev": false,
+    "is_watch": true,
+    "pub": "2026-12-23 00:19 UTC",
+    "reported_ago": "2\u00a0hours, 39\u00a0minutes ago"
+  },
+  {
+    "cve_id": "CVE-2026-158315",
+    "title": "CVE-2026-158315 - Cube: SQL injection via query time zones in the legacy SQL planner",
+    "link": "https://cvefeed.io/vuln/detail/CVE-2026-158315",
+    "source": "cvefeed.io (High/Critical)",
+    "severity": "high",
+    "score": 8.1,
+    "is_kev": false,
+    "is_watch": true,
+    "pub": "2026-12-23 00:19 UTC",
+    "reported_ago": "2\u00a0hours, 39\u00a0minutes ago"
+  }
+]

@@ -466,5 +466,89 @@
     "is_watch": false,
     "pub": "2026-12-25 09:18 UTC",
     "reported_ago": "5\u00a0hours, 58\u00a0minutes ago"
+  },
+  {
+    "cve_id": "CVE-2026-132820",
+    "title": "CVE-2026-132820 - strongSwan libstrongswan X.509 Extension Parsing Authentication Bypass",
+    "link": "https://cvefeed.io/vuln/detail/CVE-2026-132820",
+    "source": "cvefeed.io (High/Critical)",
+    "severity": "high",
+    "score": 8.2,
+    "is_kev": false,
+    "is_watch": true,
+    "pub": "2026-12-25 20:18 UTC",
+    "reported_ago": "1\u00a0hour, 2\u00a0minutes ago"
+  },
+  {
+    "cve_id": "CVE-2026-160039",
+    "title": "CVE-2026-160039 - HexaCluster pg_dbms_job Privilege Escalation",
+    "link": "https://cvefeed.io/vuln/detail/CVE-2026-160039",
+    "source": "cvefeed.io (High/Critical)",
+    "severity": "high",
+    "score": 8.8,
+    "is_kev": false,
+    "is_watch": true,
+    "pub": "2026-12-25 18:18 UTC",
+    "reported_ago": "3\u00a0hours, 1\u00a0minute ago"
+  },
+  {
+    "cve_id": "CVE-2026-160025",
+    "title": "CVE-2026-160025 - Websoft9 before 2.4.7 Hard-coded API Key in apphub Control-Plane API",
+    "link": "https://cvefeed.io/vuln/detail/CVE-2026-160025",
+    "source": "cvefeed.io (High/Critical)",
+    "severity": "high",
+    "score": 8.8,
+    "is_kev": false,
+    "is_watch": true,
+    "pub": "2026-12-25 16:18 UTC",
+    "reported_ago": "5\u00a0hours, 2\u00a0minutes ago"
+  },
+  {
+    "cve_id": "CVE-2026-160024",
+    "title": "CVE-2026-160024 - Websoft9 before 2.4.7 Missing Authentication via apphub API Key Skip List",
+    "link": "https://cvefeed.io/vuln/detail/CVE-2026-160024",
+    "source": "cvefeed.io (High/Critical)",
+    "severity": "high",
+    "score": 8.8,
+    "is_kev": false,
+    "is_watch": true,
+    "pub": "2026-12-25 16:18 UTC",
+    "reported_ago": "5\u00a0hours, 2\u00a0minutes ago"
+  },
+  {
+    "cve_id": "CVE-2026-160023",
+    "title": "CVE-2026-160023 - Magnitude CLI before 0.1.4 Permissive CORS Policy via null Origin in ACN Service",
+    "link": "https://cvefeed.io/vuln/detail/CVE-2026-160023",
+    "source": "cvefeed.io (High/Critical)",
+    "severity": "high",
+    "score": 8.8,
+    "is_kev": false,
+    "is_watch": true,
+    "pub": "2026-12-25 16:18 UTC",
+    "reported_ago": "5\u00a0hours, 2\u00a0minutes ago"
+  },
+  {
+    "cve_id": "CVE-2026-160021",
+    "title": "CVE-2026-160021 - Taskosaur before 0.1.4 Cross-Tenant Task Takeover via Jira Sync",
+    "link": "https://cvefeed.io/vuln/detail/CVE-2026-160021",
+    "source": "cvefeed.io (High/Critical)",
+    "severity": "high",
+    "score": 8.7,
+    "is_kev": false,
+    "is_watch": false,
+    "pub": "2026-12-25 16:18 UTC",
+    "reported_ago": "5\u00a0hours, 2\u00a0minutes ago"
+  },
+  {
+    "cve_id": "CVE-2026-160020",
+    "title": "CVE-2026-160020 - ai-jail 3.8.0 before 3.10.2 Sandbox Escape via --protect-git-metadata Bypass",
+    "link": "https://cvefeed.io/vuln/detail/CVE-2026-160020",
+    "source": "cvefeed.io (High/Critical)",
+    "severity": "high",
+    "score": 8.6,
+    "is_kev": false,
+    "is_watch": false,
+    "pub": "2026-12-25 16:18 UTC",
+    "reported_ago": "5\u00a0hours, 2\u00a0minutes ago"
   }
 ]

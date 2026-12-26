@@ -2,7 +2,7 @@
 
 | Month | Critical | High | Medium | Total |
 |-------|---------:|-----:|-------:|------:|
-| [December](December/) | 457 | 991 | 0 | 1448 |
+| [December](December/) | 465 | 1008 | 0 | 1473 |
 | [November](November/) | 590 | 1141 | 0 | 1731 |
 | [October](October/) | 731 | 1333 | 0 | 2064 |
 | [September](September/) | 775 | 1439 | 0 | 2214 |

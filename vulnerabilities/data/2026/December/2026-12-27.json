@@ -1,0 +1,62 @@
+[
+  {
+    "cve_id": "CVE-2026-55802",
+    "title": "CVE-2026-55802 - MinIO AIStor Improper JWT Issuer Validation Vulnerability",
+    "link": "https://cvefeed.io/vuln/detail/CVE-2026-55802",
+    "source": "cvefeed.io (High/Critical)",
+    "severity": "high",
+    "score": 8.7,
+    "is_kev": false,
+    "is_watch": true,
+    "pub": "2026-12-27 06:18 UTC",
+    "reported_ago": "1\u00a0hour, 46\u00a0minutes ago"
+  },
+  {
+    "cve_id": "CVE-2026-160449",
+    "title": "CVE-2026-160449 - Portabase 1.38.0 before 1.39.3 Master Key Disclosure via Legacy Backup Restore",
+    "link": "https://cvefeed.io/vuln/detail/CVE-2026-160449",
+    "source": "cvefeed.io (High/Critical)",
+    "severity": "high",
+    "score": 8.3,
+    "is_kev": false,
+    "is_watch": false,
+    "pub": "2026-12-27 04:18 UTC",
+    "reported_ago": "3\u00a0hours, 46\u00a0minutes ago"
+  },
+  {
+    "cve_id": "CVE-2026-160446",
+    "title": "CVE-2026-160446 - L-Shop 1.0.0-beta2 Payment Callback Forgery via Disabled Robokassa Payer",
+    "link": "https://cvefeed.io/vuln/detail/CVE-2026-160446",
+    "source": "cvefeed.io (High/Critical)",
+    "severity": "high",
+    "score": 8.7,
+    "is_kev": false,
+    "is_watch": false,
+    "pub": "2026-12-27 04:18 UTC",
+    "reported_ago": "3\u00a0hours, 46\u00a0minutes ago"
+  },
+  {
+    "cve_id": "CVE-2026-160445",
+    "title": "CVE-2026-160445 - Mouthful 1.1.1 through 1.2.0 Authentication Bypass via Password Login on OAuth-Only Instances",
+    "link": "https://cvefeed.io/vuln/detail/CVE-2026-160445",
+    "source": "cvefeed.io (High/Critical)",
+    "severity": "high",
+    "score": 8.8,
+    "is_kev": false,
+    "is_watch": true,
+    "pub": "2026-12-27 04:18 UTC",
+    "reported_ago": "3\u00a0hours, 46\u00a0minutes ago"
+  },
+  {
+    "cve_id": "CVE-2026-159221",
+    "title": "CVE-2026-159221 - DBMail Authentication Bypass via CRAM-MD5 Response Manipulation",
+    "link": "https://cvefeed.io/vuln/detail/CVE-2026-159221",
+    "source": "cvefeed.io (High/Critical)",
+    "severity": "high",
+    "score": 8.4,
+    "is_kev": false,
+    "is_watch": true,
+    "pub": "2026-12-27 04:18 UTC",
+    "reported_ago": "3\u00a0hours, 46\u00a0minutes ago"
+  }
+]

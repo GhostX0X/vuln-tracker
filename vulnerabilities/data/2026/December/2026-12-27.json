@@ -358,5 +358,53 @@
     "is_watch": true,
     "pub": "2026-12-27 08:18 UTC",
     "reported_ago": "7\u00a0hours, 46\u00a0minutes ago"
+  },
+  {
+    "cve_id": "CVE-2026-160242",
+    "title": "CVE-2026-160242 - GoYourLife GOLiFE CARE X BLE Firmware out-of-bounds write",
+    "link": "https://cvefeed.io/vuln/detail/CVE-2026-160242",
+    "source": "cvefeed.io (High/Critical)",
+    "severity": "critical",
+    "score": 9.6,
+    "is_kev": false,
+    "is_watch": false,
+    "pub": "2026-12-27 18:19 UTC",
+    "reported_ago": "42\u00a0minutes ago"
+  },
+  {
+    "cve_id": "CVE-2026-159679",
+    "title": "CVE-2026-159679 - WordPress Asgaros Forum plugin < 3.6.3 - Cross Site Request Forgery (CSRF) vulnerability",
+    "link": "https://cvefeed.io/vuln/detail/CVE-2026-159679",
+    "source": "cvefeed.io (High/Critical)",
+    "severity": "high",
+    "score": 8.0,
+    "is_kev": false,
+    "is_watch": true,
+    "pub": "2026-12-27 18:19 UTC",
+    "reported_ago": "42\u00a0minutes ago"
+  },
+  {
+    "cve_id": "CVE-2026-152575",
+    "title": "CVE-2026-152575 - WordPress GiveWP plugin < 4.21.1.1 - Cross Site Request Forgery (CSRF) vulnerability",
+    "link": "https://cvefeed.io/vuln/detail/CVE-2026-152575",
+    "source": "cvefeed.io (High/Critical)",
+    "severity": "high",
+    "score": 8.0,
+    "is_kev": false,
+    "is_watch": true,
+    "pub": "2026-12-27 18:19 UTC",
+    "reported_ago": "42\u00a0minutes ago"
+  },
+  {
+    "cve_id": "CVE-2026-160196",
+    "title": "CVE-2026-160196 - OrchestratorInc agent-orchestrator Terminal Mux WebSocket terminal_mux.go terminalMuxHandler authorization",
+    "link": "https://cvefeed.io/vuln/detail/CVE-2026-160196",
+    "source": "cvefeed.io (High/Critical)",
+    "severity": "high",
+    "score": 10.0,
+    "is_kev": false,
+    "is_watch": false,
+    "pub": "2026-12-27 17:18 UTC",
+    "reported_ago": "1\u00a0hour, 43\u00a0minutes ago"
   }
 ]

@@ -790,5 +790,77 @@
     "is_watch": true,
     "pub": "2026-12-29 20:19 UTC",
     "reported_ago": "1\u00a0hour, 33\u00a0minutes ago"
+  },
+  {
+    "cve_id": "CVE-2026-63468",
+    "title": "CVE-2026-63468 - OpenAM: Remote code execution via XACML policy import",
+    "link": "https://cvefeed.io/vuln/detail/CVE-2026-63468",
+    "source": "cvefeed.io (High/Critical)",
+    "severity": "critical",
+    "score": 9.1,
+    "is_kev": false,
+    "is_watch": true,
+    "pub": "2026-12-29 23:18 UTC",
+    "reported_ago": "3\u00a0hours, 8\u00a0minutes ago"
+  },
+  {
+    "cve_id": "CVE-2026-161531",
+    "title": "CVE-2026-161531 - TRENDnet TEW-673GRU httpd HNAP handler authorization",
+    "link": "https://cvefeed.io/vuln/detail/CVE-2026-161531",
+    "source": "cvefeed.io (High/Critical)",
+    "severity": "critical",
+    "score": 10.0,
+    "is_kev": false,
+    "is_watch": false,
+    "pub": "2026-12-29 23:18 UTC",
+    "reported_ago": "3\u00a0hours, 8\u00a0minutes ago"
+  },
+  {
+    "cve_id": "CVE-2026-162294",
+    "title": "CVE-2026-162294 - Serialize JavaScript: Options are read through the prototype chain, allowing code injection via a polluted Object.prototype.space",
+    "link": "https://cvefeed.io/vuln/detail/CVE-2026-162294",
+    "source": "cvefeed.io (High/Critical)",
+    "severity": "high",
+    "score": 8.1,
+    "is_kev": false,
+    "is_watch": true,
+    "pub": "2026-12-29 22:19 UTC",
+    "reported_ago": "4\u00a0hours, 6\u00a0minutes ago"
+  },
+  {
+    "cve_id": "CVE-2026-162288",
+    "title": "CVE-2026-162288 - Krayin CRM before 2.2.8 Authorization Bypass via linkToEmail Event Listener",
+    "link": "https://cvefeed.io/vuln/detail/CVE-2026-162288",
+    "source": "cvefeed.io (High/Critical)",
+    "severity": "high",
+    "score": 8.6,
+    "is_kev": false,
+    "is_watch": false,
+    "pub": "2026-12-29 22:19 UTC",
+    "reported_ago": "4\u00a0hours, 6\u00a0minutes ago"
+  },
+  {
+    "cve_id": "CVE-2026-162280",
+    "title": "CVE-2026-162280 - debug: Remote rdbg cookie can be bypassed by sending the unauthenticated '-' sentinel",
+    "link": "https://cvefeed.io/vuln/detail/CVE-2026-162280",
+    "source": "cvefeed.io (High/Critical)",
+    "severity": "critical",
+    "score": 9.2,
+    "is_kev": false,
+    "is_watch": true,
+    "pub": "2026-12-29 22:19 UTC",
+    "reported_ago": "4\u00a0hours, 6\u00a0minutes ago"
+  },
+  {
+    "cve_id": "CVE-2026-162279",
+    "title": "CVE-2026-162279 - debug: Remote debugger cookie is not checked for some kinds of clients",
+    "link": "https://cvefeed.io/vuln/detail/CVE-2026-162279",
+    "source": "cvefeed.io (High/Critical)",
+    "severity": "critical",
+    "score": 9.2,
+    "is_kev": false,
+    "is_watch": true,
+    "pub": "2026-12-29 22:19 UTC",
+    "reported_ago": "4\u00a0hours, 6\u00a0minutes ago"
   }
 ]

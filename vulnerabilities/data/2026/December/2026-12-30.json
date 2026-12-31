@@ -862,5 +862,53 @@
     "is_watch": false,
     "pub": "2026-12-30 17:18 UTC",
     "reported_ago": "4\u00a0hours, 47\u00a0minutes ago"
+  },
+  {
+    "cve_id": "CVE-2026-162794",
+    "title": "CVE-2026-162794 - Puma: Reactor blocks on `100 Continue` writes to clients that stop reading, stalling other connections",
+    "link": "https://cvefeed.io/vuln/detail/CVE-2026-162794",
+    "source": "cvefeed.io (High/Critical)",
+    "severity": "high",
+    "score": 8.2,
+    "is_kev": false,
+    "is_watch": false,
+    "pub": "2026-12-30 23:21 UTC",
+    "reported_ago": "2\u00a0hours, 36\u00a0minutes ago"
+  },
+  {
+    "cve_id": "CVE-2026-162791",
+    "title": "CVE-2026-162791 - Puma: Accept loop retries without pausing when out of file descriptors, flooding the log",
+    "link": "https://cvefeed.io/vuln/detail/CVE-2026-162791",
+    "source": "cvefeed.io (High/Critical)",
+    "severity": "high",
+    "score": 8.7,
+    "is_kev": false,
+    "is_watch": false,
+    "pub": "2026-12-30 23:21 UTC",
+    "reported_ago": "2\u00a0hours, 36\u00a0minutes ago"
+  },
+  {
+    "cve_id": "CVE-2026-162416",
+    "title": "CVE-2026-162416 - TOTOLINK EX200 wireless.so setWiFiRepeaterConfig stack-based overflow",
+    "link": "https://cvefeed.io/vuln/detail/CVE-2026-162416",
+    "source": "cvefeed.io (High/Critical)",
+    "severity": "high",
+    "score": 8.7,
+    "is_kev": false,
+    "is_watch": false,
+    "pub": "2026-12-30 23:21 UTC",
+    "reported_ago": "2\u00a0hours, 36\u00a0minutes ago"
+  },
+  {
+    "cve_id": "CVE-2026-162415",
+    "title": "CVE-2026-162415 - Tenda AC18 httpd formGetDhcpServer stack-based overflow",
+    "link": "https://cvefeed.io/vuln/detail/CVE-2026-162415",
+    "source": "cvefeed.io (High/Critical)",
+    "severity": "high",
+    "score": 8.7,
+    "is_kev": false,
+    "is_watch": false,
+    "pub": "2026-12-30 23:21 UTC",
+    "reported_ago": "2\u00a0hours, 36\u00a0minutes ago"
   }
 ]

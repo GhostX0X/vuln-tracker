@@ -58,5 +58,113 @@
     "is_watch": true,
     "pub": "2027-01-01 00:19 UTC",
     "reported_ago": "16\u00a0minutes ago"
+  },
+  {
+    "cve_id": "CVE-2026-163770",
+    "title": "CVE-2026-163770 - fastavro before 1.16.0 Memory Exhaustion via Zero-Byte Array Items in read_array()",
+    "link": "https://cvefeed.io/vuln/detail/CVE-2026-163770",
+    "source": "cvefeed.io (High/Critical)",
+    "severity": "high",
+    "score": 8.7,
+    "is_kev": false,
+    "is_watch": true,
+    "pub": "2027-01-01 03:17 UTC",
+    "reported_ago": "3\u00a0hours, 19\u00a0minutes ago"
+  },
+  {
+    "cve_id": "CVE-2026-163768",
+    "title": "CVE-2026-163768 - WGDashboard 4.3.0 before 4.3.5 Account Takeover via Brute-Forceable Password Reset Token",
+    "link": "https://cvefeed.io/vuln/detail/CVE-2026-163768",
+    "source": "cvefeed.io (High/Critical)",
+    "severity": "critical",
+    "score": 9.3,
+    "is_kev": false,
+    "is_watch": true,
+    "pub": "2027-01-01 03:17 UTC",
+    "reported_ago": "3\u00a0hours, 19\u00a0minutes ago"
+  },
+  {
+    "cve_id": "CVE-2026-163755",
+    "title": "CVE-2026-163755 - php-http/message before 1.17.0 Cookie Disclosure via Cookie::matchDomain",
+    "link": "https://cvefeed.io/vuln/detail/CVE-2026-163755",
+    "source": "cvefeed.io (High/Critical)",
+    "severity": "high",
+    "score": 8.2,
+    "is_kev": false,
+    "is_watch": false,
+    "pub": "2027-01-01 03:17 UTC",
+    "reported_ago": "3\u00a0hours, 19\u00a0minutes ago"
+  },
+  {
+    "cve_id": "CVE-2026-163746",
+    "title": "CVE-2026-163746 - Needle before 2.9.2 and 3.5.2 Credential Exposure via Persisted URL Credentials",
+    "link": "https://cvefeed.io/vuln/detail/CVE-2026-163746",
+    "source": "cvefeed.io (High/Critical)",
+    "severity": "high",
+    "score": 8.2,
+    "is_kev": false,
+    "is_watch": false,
+    "pub": "2027-01-01 03:17 UTC",
+    "reported_ago": "3\u00a0hours, 19\u00a0minutes ago"
+  },
+  {
+    "cve_id": "CVE-2026-163744",
+    "title": "CVE-2026-163744 - Needle before 2.9.2 and 3.5.2 Denial of Service via Inherited Property Name",
+    "link": "https://cvefeed.io/vuln/detail/CVE-2026-163744",
+    "source": "cvefeed.io (High/Critical)",
+    "severity": "high",
+    "score": 8.7,
+    "is_kev": false,
+    "is_watch": false,
+    "pub": "2027-01-01 03:17 UTC",
+    "reported_ago": "3\u00a0hours, 19\u00a0minutes ago"
+  },
+  {
+    "cve_id": "CVE-2026-163743",
+    "title": "CVE-2026-163743 - RDoc 4.0.0 before 8.2.0 Path Traversal via RDoc::RI::Servlet#asset on Windows",
+    "link": "https://cvefeed.io/vuln/detail/CVE-2026-163743",
+    "source": "cvefeed.io (High/Critical)",
+    "severity": "high",
+    "score": 8.7,
+    "is_kev": false,
+    "is_watch": true,
+    "pub": "2027-01-01 03:17 UTC",
+    "reported_ago": "3\u00a0hours, 19\u00a0minutes ago"
+  },
+  {
+    "cve_id": "CVE-2026-163741",
+    "title": "CVE-2026-163741 - OpenGRC before 1.1.0 Account Takeover via Unauthenticated Survey Access Page",
+    "link": "https://cvefeed.io/vuln/detail/CVE-2026-163741",
+    "source": "cvefeed.io (High/Critical)",
+    "severity": "critical",
+    "score": 9.3,
+    "is_kev": false,
+    "is_watch": false,
+    "pub": "2027-01-01 03:17 UTC",
+    "reported_ago": "3\u00a0hours, 19\u00a0minutes ago"
+  },
+  {
+    "cve_id": "CVE-2026-163740",
+    "title": "CVE-2026-163740 - Dolibarr ERP CRM 8.0.0 through 24.0.4 Authentication Bypass via LDAP Empty Password",
+    "link": "https://cvefeed.io/vuln/detail/CVE-2026-163740",
+    "source": "cvefeed.io (High/Critical)",
+    "severity": "critical",
+    "score": 9.8,
+    "is_kev": false,
+    "is_watch": true,
+    "pub": "2027-01-01 03:17 UTC",
+    "reported_ago": "3\u00a0hours, 19\u00a0minutes ago"
+  },
+  {
+    "cve_id": "CVE-2026-163738",
+    "title": "CVE-2026-163738 - SModelS through 3.3.0 Code Execution via eval() in getParticlesFromSLHA",
+    "link": "https://cvefeed.io/vuln/detail/CVE-2026-163738",
+    "source": "cvefeed.io (High/Critical)",
+    "severity": "high",
+    "score": 8.5,
+    "is_kev": false,
+    "is_watch": false,
+    "pub": "2027-01-01 03:17 UTC",
+    "reported_ago": "3\u00a0hours, 19\u00a0minutes ago"
   }
 ]

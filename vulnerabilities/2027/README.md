@@ -2,4 +2,4 @@
 
 | Month | Critical | High | Medium | Total |
 |-------|---------:|-----:|-------:|------:|
-| [January](January/) | 3 | 11 | 0 | 14 |
+| [January](January/) | 6 | 18 | 0 | 24 |
